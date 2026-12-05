@@ -1,0 +1,12 @@
+{
+  "id": "/",
+  "name": "Supplement Tracker",
+  "short_name": "Supplements",
+  "description": "Gerenciamento e lembretes de suplementos",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "pt-BR"
+}
