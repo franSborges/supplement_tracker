@@ -21,7 +21,7 @@
 // }
 
 
-const VAPID_PUBLIC_KEY = import.meta.env.PUBLIC_KEY;
+const VAPID_PUBLIC_KEY = import.meta.env.VITE_PUBLIC_KEY;
 
 export async function subscribeToPush(): Promise<PushSubscription> {
   if (!VAPID_PUBLIC_KEY) {
