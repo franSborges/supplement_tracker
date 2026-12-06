@@ -3,7 +3,7 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
-import { testNotification } from "./services/notifications";
+import { subscribeToPush, testNotification } from "./services/notifications";
 
 function App() {
   const [count, setCount] = useState(0)
@@ -32,13 +32,17 @@ function App() {
 
 
         <button
-          onClick={() =>
-            testNotification().catch((error) => {
-              alert(error.message);
-            })
-          }
+          onClick={async () => {
+            try {
+              const subscription = await subscribeToPush();
+
+              alert(JSON.stringify(subscription.toJSON(), null, 2));
+            } catch (error) {
+              alert(String(error));
+            }
+          }}
         >
-          Testar notificação
+          Ativar Web Push
         </button>
       </section>
 

@@ -19,3 +19,27 @@ export async function testNotification(): Promise<void> {
     tag: "supplement-test",
   });
 }
+
+
+const VAPID_PUBLIC_KEY = import.meta.env.PUBLIC_KEY;
+
+export async function subscribeToPush(): Promise<PushSubscription> {
+  if (!VAPID_PUBLIC_KEY) {
+    throw new Error("Chave não configurada");
+    
+  }
+  
+  const registration = await navigator.serviceWorker.ready;
+
+  const existingSubscription =
+    await registration.pushManager.getSubscription();
+
+  if (existingSubscription) {
+    return existingSubscription;
+  }
+
+  return registration.pushManager.subscribe({
+    userVisibleOnly: true,
+    applicationServerKey: VAPID_PUBLIC_KEY,
+  });
+}
