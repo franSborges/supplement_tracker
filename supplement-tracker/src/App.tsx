@@ -3,7 +3,7 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
-import { subscribeToPush, testNotification } from "./services/notifications";
+import { subscribeToPush } from "./services/notifications";
 
 function App() {
   const [count, setCount] = useState(0)
