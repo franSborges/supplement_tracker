@@ -3,11 +3,8 @@
 ## Sobre o projeto
 
 O Supplement Tracker é uma Progressive Web App (PWA) desenvolvida para auxiliar no gerenciamento e acompanhamento do consumo diário de vitaminas e suplementos, através de lembretes personalizáveis e histórico de consumo.
-
 O projeto surgiu de uma necessidade pessoal: manter uma rotina consistente de consumo de suplementos, evitando esquecimentos ao longo do dia.
-
 A aplicação propõe uma experiência multiplataforma, permitindo receber notificações em dispositivos móveis e desktops, sem a necessidade de desenvolver aplicações nativas ou depender de lojas de aplicativos.
-
 Além de solucionar uma necessidade cotidiana, o projeto tem como objetivo explorar conceitos de engenharia e arquitetura de software, desenvolvimento cloud-native, processamento assíncrono e automação de tarefas.
 
 ## Funcionalidades
@@ -51,7 +48,7 @@ Além de solucionar uma necessidade cotidiana, o projeto tem como objetivo explo
 
 ## Status do projeto
 
-🚧 Em desenvolvimento — Proof of Concept (POC).
+🚧 Em desenvolvimento - Proof of Concept (POC).
 
 - [x] Configuração da PWA.
 - [x] Deploy no Cloudflare Workers.
