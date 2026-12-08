@@ -36,9 +36,14 @@ function App() {
             try {
               const subscription = await subscribeToPush();
 
-              alert(JSON.stringify(subscription.toJSON(), null, 2));
+              await navigator.clipboard.writeText(
+                JSON.stringify(subscription.toJSON(), null, 2)
+              );
+
+              alert("Inscrição copiada!");
             } catch (error) {
               alert(String(error));
+              console.log(error)
             }
           }}
         >
